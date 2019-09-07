@@ -1,0 +1,1 @@
+**Normas para Gerenciamento de ativos**
