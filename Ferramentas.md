@@ -3,7 +3,7 @@
 
 
 
-[GPinventory]() -** Oficial Microsoft** <br>
+[GPinventory]() - **Oficial Microsoft** <br>
 [OCS Inventory]() - Prioridade <br>
 [Spiceworks]() - Prioridade <br>
 [GLPI]() <br>
