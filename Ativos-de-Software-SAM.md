@@ -2,6 +2,8 @@
 
 O SAM ajuda você a controlar custos, reduzir riscos e tirar mais de seus investimentos em software.
 
+[Acesse a página Oficial do SAM](https://www.microsoft.com/en-us/sam) <br>
+
 Está relacionado com a gestão dos ativos de software da empresa, incluindo softwares de aplicação (muitos relacionados aos negócios da empresa como ERP e softwares de edição diversos), softwares básicos (como sistemas operacionais, drivers e servidores de banco de dados) e software de suporte (como ferramentas de gerenciamento, manutenção e segurança). SAM envolve desde o inventário dos softwares existentes, até o controle de licenças, contratos e monitoramento de uso dos softwares.
 
 **MAP Toolkit 9.6**
