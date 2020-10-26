@@ -8,3 +8,5 @@ Está relacionado com a gestão dos ativos de software da empresa, incluindo sof
 
 [Microsoft Assessment and Planning Toolkit](https://www.microsoft.com/en-us/download/details.aspx?id=7826) <br>
 [MAP Toolkit 9.6](https://www.youtube.com/watch?v=t61Zp4iGXtc) <br>
+
+[Inventário de servidores/workstations Windows com GP Inventory](https://athiago.wordpress.com/2010/07/18/inventario-de-servidores-windows-com-gp-inventory/) <br>
