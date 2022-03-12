@@ -12,3 +12,7 @@ Está relacionado com a gestão dos ativos de software da empresa, incluindo sof
 [MAP Toolkit 9.6](https://www.youtube.com/watch?v=t61Zp4iGXtc) - **Treinamento**<br>
 [Inventário de servidores/workstations Windows com GP Inventory](https://athiago.wordpress.com/2010/07/18/inventario-de-servidores-windows-com-gp-inventory/) <br>
 [Como fazer o inventário de sua rede utilizando o MAP Toolkit 9.6](https://www.youtube.com/watch?v=t61Zp4iGXtc) <br>
+
+**Pesquisa de Software**
+
+[Capterra](https://www.capterra.com.br/) - Site de Pesquisa de Software<br>
