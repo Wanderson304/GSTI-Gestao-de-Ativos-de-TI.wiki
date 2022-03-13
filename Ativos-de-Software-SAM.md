@@ -12,6 +12,7 @@ Está relacionado com a gestão dos ativos de software da empresa, incluindo sof
 [MAP Toolkit 9.6](https://www.youtube.com/watch?v=t61Zp4iGXtc) - **Treinamento**<br>
 [Inventário de servidores/workstations Windows com GP Inventory](https://athiago.wordpress.com/2010/07/18/inventario-de-servidores-windows-com-gp-inventory/) <br>
 [Como fazer o inventário de sua rede utilizando o MAP Toolkit 9.6](https://www.youtube.com/watch?v=t61Zp4iGXtc) <br>
+[Licenciamento: Guia de Sobrevivência](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/12238.licenciamento-guia-de-sobrevivencia.aspx) <br>
 
 **Outros**
 
