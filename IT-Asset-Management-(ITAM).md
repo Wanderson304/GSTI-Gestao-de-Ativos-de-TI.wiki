@@ -2,4 +2,4 @@
 
  Gestão integrada de todos os ativos tecnológicos pertencentes à organização. 
 
-Na prática, é inviável tentar gerenciar os ativos de TI de uma empresa de maneira manual. O emprego de ferramentas que automatizem os processos ITAM é essencial. Neste sentido, uma alternativa de ferramenta nacional bem consolidada para ITAM é o sistema ADOTI. Esta ferramenta disponibiliza recursos tanto para gerenciamento de ativos de software (SAM), quanto para ativos de hardware (HAM). 
+Na prática, é inviável tentar gerenciar os ativos de TI de uma empresa de maneira manual. O emprego de ferramentas que automatizem os processos ITAM é essencial. Neste sentido, uma alternativa de ferramenta nacional bem consolidada para ITAM é o [Sistema ADOTI](https://adoti.com.br/) Esta ferramenta disponibiliza recursos tanto para gerenciamento de ativos de software (SAM), quanto para ativos de hardware (HAM). 
