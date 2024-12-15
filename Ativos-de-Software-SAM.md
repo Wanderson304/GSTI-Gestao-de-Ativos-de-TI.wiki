@@ -18,3 +18,4 @@ Está relacionado com a gestão dos ativos de software da empresa, incluindo sof
 
 [Licenciamento: Guia de Sobrevivência](https://social.technet.microsoft.com/wiki/pt-br/contents/articles/12238.licenciamento-guia-de-sobrevivencia.aspx) <br>
 [Capterra](https://www.capterra.com.br/) - Site de Pesquisa de Software para todos os senários<br>
+[Baixar de Software Públicos](https://softwarepublico.gov.br/social/search/software_infos?page=2&query=&sort=rating) - [[TOP]] <br>
