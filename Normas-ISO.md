@@ -6,7 +6,7 @@
 
 **ISO 19770-1** - Gestão de ativos de TI. <br> 
 
-**ISO/IEC 19770-2:2015** - Etiqueta de identificação de software. <br>
+**ISO 19770-2** - Etiqueta de identificação de software. <br>
 
 **Outros**
 
