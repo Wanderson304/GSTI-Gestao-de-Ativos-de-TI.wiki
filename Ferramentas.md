@@ -1,8 +1,7 @@
 
 **Ferramentas**
 
-
-
+[GLPI inventory](https://glpi-project.org/discover-native-glpi-inventory/) <br>
 [GPinventory]() - **Oficial Microsoft** <br>
 [OCS Inventory]() - Prioridade <br>
 [Spiceworks]() - Prioridade <br>
